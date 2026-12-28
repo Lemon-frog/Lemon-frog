@@ -42,4 +42,4 @@ IT student and developer interested in building practical applications and engag
 - Static site deployment with GitHub Pages and Vercel
 - Git and GitHub workflows
 
-[Visit my portfolio](https://lemon-frog.github.io/Portfolio/)
+[Visit my portfolio](https://lemon-frog.github.io/portfolio/)
